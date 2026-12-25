@@ -1,0 +1,26 @@
+# Universal Agent Workspace — Python Dependencies
+# Core scripts (collect_env.py, rag_search.py, kb_build_index.py, kb_search.py,
+# http_fetch.py, sync_indexed_links.py, smoke_test.py) run on Python 3.10+ stdlib ONLY (BM25/FTS5 mode).
+# Install the optional groups below to unlock vector embeddings, rich HTML/PDF/Office parsing, and OCR.
+
+# --- Optional 1: Better web & HTML cleaning + stemming ---
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+html2text>=2024.2.26
+snowballstemmer>=2.2.0
+
+# --- Optional 2: Document extraction (PDF, DOCX, XLSX) ---
+pymupdf>=1.24.0
+pymupdf4llm>=0.0.17
+python-docx>=1.1.0
+openpyxl>=3.1.2
+
+# --- Optional 3: Local hybrid vector embeddings (choose one) ---
+# fastembed>=0.3.0
+# numpy>=1.26.0
+# sentence-transformers>=3.0.0
+# sqlite-vec>=0.1.6
+
+# --- Optional 4: Image OCR (requires system tesseract-ocr binary) ---
+# pytesseract>=0.3.10
+# Pillow>=10.3.0

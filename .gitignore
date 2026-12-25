@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.agent_runtime/
+private/
+local_rag.db
+kb/index/*.sqlite*
+*.log
+.DS_Store
+stale_files_audit.md
