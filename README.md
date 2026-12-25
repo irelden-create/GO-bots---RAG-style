@@ -115,10 +115,10 @@ The agent pauses to ask only when it matters: sending external messages or email
 
 ## Quick Start
 
-1. **Without Git (simplest path):** download the archive in one click: [GO-bots---RAG-style-main.zip](https://github.com/irelden-create/GO-bots---RAG-style/archive/refs/heads/main.zip) (or click `Code → Download ZIP` on the repository page), drop or upload the archive to your agent, and send one short instruction (for example: *"Unpack this archive into the workspace root and set up the package following the instructions inside"*). The agent unpacks everything into the root and configures itself — no manual unpacking needed.
+1. **Without Git (simplest path):** download the archive in one click: [GO-bots---RAG-style-main.zip](https://github.com/or-many/GO-bots---RAG-style/archive/refs/heads/main.zip) (or click `Code → Download ZIP` on the repository page), drop or upload the archive to your agent, and send one short instruction (for example: *"Unpack this archive into the workspace root and set up the package following the instructions inside"*). The agent unpacks everything into the root and configures itself — no manual unpacking needed.
 2. **With Git (advanced path for repo users):** you don't need to download a ZIP or copy-paste a prompt manually — clone (or fork) the repository directly into your workspace root:
    ```bash
-   git clone https://github.com/irelden-create/GO-bots---RAG-style.git agent-workspace && cd agent-workspace
+   git clone https://github.com/or-many/GO-bots---RAG-style.git agent-workspace && cd agent-workspace
    ```
    CLI and IDE agents auto-load the root `AGENTS.md` / `CLAUDE.md`, and for initial setup you simply point your agent to `prompt/BOOTSTRAP_PROMPT.md`.
 
